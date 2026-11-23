@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-17",
+  "generated": "2026-11-23",
   "reach": {
-    "babies_total": 1852,
+    "babies_total": 1857,
     "staff_attribution": {
-      "babies_with_staff_code": 1826,
+      "babies_with_staff_code": 1831,
       "babies_with_multiple_staff_codes": 1673
     },
-    "register_as_of": "2026-11-16",
+    "register_as_of": "2026-11-23",
     "first_visit_from": "2017-01-01",
     "babies_by_year": [
       {
@@ -56,7 +56,7 @@
       },
       {
         "year": 2026,
-        "n": 153,
+        "n": 158,
         "partial": true
       }
     ],
@@ -64,8 +64,8 @@
     "babies_per_month_recent": 15.8,
     "girls": {
       "pct": 46.5,
-      "n": 860,
-      "of": 1850
+      "n": 862,
+      "of": 1855
     },
     "localities_named": 42,
     "top_localities": [
@@ -112,14 +112,14 @@
     ],
     "bag4life": {
       "pct": 93.6,
-      "n": 1734,
-      "of": 1852,
+      "n": 1739,
+      "of": 1857,
       "from_year": 2017,
-      "total": 1734
+      "total": 1739
     }
   },
   "monthly_activity": {
-    "as_of": "2026-11-16",
+    "as_of": "2026-11-23",
     "months": [
       {
         "month": "2025-12",
@@ -222,11 +222,11 @@
       },
       {
         "month": "2026-11",
-        "first": 6,
-        "second": 3,
-        "third": 5,
+        "first": 11,
+        "second": 6,
+        "third": 9,
         "six_month": 2,
-        "total": 16,
+        "total": 28,
         "partial": true
       }
     ],
@@ -244,13 +244,13 @@
     "median_age_days_at_first_visit": 11.0,
     "first_visit_within_14_days": {
       "pct": 65.1,
-      "n": 1202,
-      "of": 1847
+      "n": 1205,
+      "of": 1852
     },
     "first_visit_within_28_days": {
       "pct": 90.9,
-      "n": 1679,
-      "of": 1847
+      "n": 1683,
+      "of": 1852
     },
     "median_age_by_year": [
       {
@@ -302,30 +302,30 @@
     "overall": {
       "v2": {
         "pct": 96.4,
-        "n": 1758,
-        "of": 1823
+        "n": 1765,
+        "of": 1831
       },
       "v3": {
-        "pct": 93.1,
-        "n": 1657,
-        "of": 1779
+        "pct": 93.2,
+        "n": 1660,
+        "of": 1782
       },
       "v6m": {
-        "pct": 89.1,
-        "n": 1204,
-        "of": 1351
+        "pct": 89.0,
+        "n": 1207,
+        "of": 1356
       }
     },
     "all_three_newborn_visits": {
       "pct": 92.4,
-      "n": 1644,
-      "of": 1779
+      "n": 1647,
+      "of": 1782
     },
     "all_followups_since": {
       "from_year": 2023,
-      "pct": 99.1,
-      "n": 558,
-      "of": 563
+      "pct": 98.8,
+      "n": 561,
+      "of": 568
     },
     "by_year": [
       {
@@ -501,29 +501,29 @@
       },
       {
         "year": 2026,
-        "babies": 153,
+        "babies": 158,
         "v2": {
-          "pct": 96.0,
-          "n": 119,
-          "of": 124
+          "pct": 95.5,
+          "n": 126,
+          "of": 132
         },
         "v3": {
           "pct": 98.8,
-          "n": 79,
-          "of": 80
+          "n": 82,
+          "of": 83
         },
         "v6m": {
-          "pct": 97.3,
-          "n": 36,
-          "of": 37
+          "pct": 92.9,
+          "n": 39,
+          "of": 42
         }
       }
     ],
     "missed_visit_reasons": [
       {
         "label": "not recorded",
-        "n": 299,
-        "pct": 89.5
+        "n": 302,
+        "pct": 89.6
       },
       {
         "label": "family not found",
@@ -549,16 +549,16 @@
     "six_month_programme_start": 2019
   },
   "third_visit": {
-    "babies": 984,
+    "babies": 988,
     "period": [
       "2021-03-23",
-      "2026-11-02"
+      "2026-11-22"
     ],
     "median_age_days": 76.0,
     "only_breastfeeding": {
       "pct": 96.2,
-      "n": 944,
-      "of": 981
+      "n": 948,
+      "of": 985
     },
     "only_breastfeeding_by_year": [
       {
@@ -593,30 +593,30 @@
       },
       {
         "year": 2026,
-        "pct": 97.4,
-        "n": 114,
-        "of": 117
+        "pct": 97.5,
+        "n": 118,
+        "of": 121
       }
     ],
     "good_attachment": {
       "pct": 99.3,
-      "n": 976,
-      "of": 983
+      "n": 980,
+      "of": 987
     },
     "any_illness_last_month": {
-      "pct": 4.7,
+      "pct": 4.6,
       "n": 34,
-      "of": 729
+      "of": 733
     },
     "medication": {
       "pct": 0.0,
       "n": 0,
-      "of": 602
+      "of": 606
     },
     "hospitalised": {
       "pct": 1.1,
       "n": 7,
-      "of": 612
+      "of": 616
     },
     "health_by_year": [
       {
@@ -651,9 +651,9 @@
       },
       {
         "year": "2026",
-        "n": 84,
+        "n": 88,
         "illness_pct": 0.0,
-        "hospitalised_pct": 1.4
+        "hospitalised_pct": 1.3
       }
     ],
     "illness_types": [
@@ -661,31 +661,31 @@
         "illness": "Fever",
         "pct": 0.1,
         "n": 1,
-        "of": 728
+        "of": 732
       },
       {
         "illness": "Diarrhoea",
         "pct": 1.1,
         "n": 7,
-        "of": 633
+        "of": 637
       },
       {
         "illness": "Cough",
         "pct": 0.8,
         "n": 5,
-        "of": 608
+        "of": 612
       },
       {
         "illness": "Vomiting",
         "pct": 3.3,
         "n": 20,
-        "of": 608
+        "of": 612
       },
       {
         "illness": "Other",
         "pct": 0.3,
         "n": 2,
-        "of": 605
+        "of": 609
       }
     ],
     "early_food_reasons": [
@@ -712,16 +712,16 @@
     ],
     "home_visit": {
       "pct": 93.3,
-      "n": 880,
-      "of": 943
+      "n": 884,
+      "of": 947
     },
     "weight_kg_median": 5.6,
     "length_cm_median": 60.0,
     "mother_weight_kg_median": 68.0,
     "mother_weight_recorded": {
       "pct": 47.3,
-      "n": 465,
-      "of": 984
+      "n": 467,
+      "of": 988
     },
     "matched_with_six_month": {
       "babies": 864,
@@ -1270,41 +1270,41 @@
     "mother_age_median": 27.0
   },
   "baseline_recent": {
-    "babies": 1107,
+    "babies": 1112,
     "period": [
       "2021-04-08",
-      "2026-11-16"
+      "2026-11-23"
     ],
     "born_in_health_facility": {
-      "pct": 95.0,
-      "n": 1052,
-      "of": 1107
+      "pct": 95.1,
+      "n": 1057,
+      "of": 1112
     },
     "caesarean": {
-      "pct": 52.8,
-      "n": 584,
-      "of": 1106
+      "pct": 52.7,
+      "n": 586,
+      "of": 1111
     },
     "regular_anc": {
       "pct": 98.5,
-      "n": 1090,
-      "of": 1107
+      "n": 1095,
+      "of": 1112
     },
     "breastfeeding_within_1h": {
-      "pct": 52.1,
-      "n": 577,
-      "of": 1107
+      "pct": 52.3,
+      "n": 582,
+      "of": 1112
     },
     "breastfeeding_initiation": [
       {
         "label": "Within 1 hour",
-        "n": 577,
-        "pct": 52.1
+        "n": 582,
+        "pct": 52.3
       },
       {
         "label": "After 24 hours",
         "n": 317,
-        "pct": 28.6
+        "pct": 28.5
       },
       {
         "label": "1-5 hours",
@@ -1318,24 +1318,24 @@
       }
     ],
     "formula_before_first_breastfeed": {
-      "pct": 20.1,
-      "n": 223,
-      "of": 1107
+      "pct": 20.2,
+      "n": 225,
+      "of": 1112
     },
     "formula_before_first_breastfeed_normal": {
-      "pct": 8.8,
-      "n": 46,
-      "of": 520
+      "pct": 9.0,
+      "n": 47,
+      "of": 523
     },
     "formula_before_first_breastfeed_caesarean": {
-      "pct": 30.3,
-      "n": 177,
-      "of": 584
+      "pct": 30.4,
+      "n": 178,
+      "of": 586
     },
     "low_birth_weight": {
-      "pct": 9.3,
-      "n": 101,
-      "of": 1081
+      "pct": 9.4,
+      "n": 102,
+      "of": 1086
     },
     "preterm": {
       "pct": null,
@@ -1343,84 +1343,84 @@
       "of": 0
     },
     "jaundice_at_visit": {
-      "pct": 46.3,
-      "n": 513,
-      "of": 1107
+      "pct": 46.4,
+      "n": 516,
+      "of": 1112
     },
     "umbilicus_not_normal": {
-      "pct": 0.5,
+      "pct": 0.4,
       "n": 5,
-      "of": 1107
+      "of": 1112
     },
     "skin_rash": {
       "pct": 34.0,
-      "n": 376,
-      "of": 1107
+      "n": 378,
+      "of": 1112
     },
     "latch_or_position_needs_help": {
       "pct": 82.4,
-      "n": 912,
-      "of": 1107
+      "n": 916,
+      "of": 1112
     },
     "latch_items_not_right": [
       {
         "item": "head of baby",
-        "pct": 48.3,
-        "n": 535,
-        "of": 1107
+        "pct": 48.5,
+        "n": 539,
+        "of": 1112
       },
       {
         "item": "facing",
         "pct": 24.7,
-        "n": 273,
-        "of": 1107
+        "n": 275,
+        "of": 1112
       },
       {
         "item": "supporting",
-        "pct": 65.4,
-        "n": 724,
-        "of": 1107
+        "pct": 65.5,
+        "n": 728,
+        "of": 1112
       },
       {
         "item": "closeness",
-        "pct": 40.4,
-        "n": 447,
-        "of": 1107
+        "pct": 40.6,
+        "n": 451,
+        "of": 1112
       },
       {
         "item": "mouth of baby",
-        "pct": 36.9,
-        "n": 409,
-        "of": 1107
+        "pct": 37.1,
+        "n": 413,
+        "of": 1112
       },
       {
         "item": "position of nipple",
-        "pct": 45.7,
-        "n": 506,
-        "of": 1107
+        "pct": 45.9,
+        "n": 510,
+        "of": 1112
       },
       {
         "item": "position of chin",
-        "pct": 40.0,
-        "n": 443,
-        "of": 1107
+        "pct": 40.2,
+        "n": 447,
+        "of": 1112
       },
       {
         "item": "position of lower lip",
-        "pct": 40.0,
-        "n": 443,
-        "of": 1107
+        "pct": 40.1,
+        "n": 446,
+        "of": 1112
       }
     ],
     "mother_food_restriction": {
       "pct": 6.5,
       "n": 72,
-      "of": 1107
+      "of": 1112
     },
     "breast_problem": {
       "pct": 5.3,
       "n": 59,
-      "of": 1107
+      "of": 1112
     },
     "mother_age_median": 29.0
   },
@@ -1655,8 +1655,8 @@
     },
     "ebf_at_third_visit": {
       "pct": 96.2,
-      "n": 944,
-      "of": 981
+      "n": 948,
+      "of": 985
     },
     "ebf_at_least_5_months": {
       "pct": 79.7,
@@ -2027,9 +2027,9 @@
     "note": "As the mother told it at the first home visit. Paper form 2017-2019, Kobo form from 2021; there are no first visit forms for 2020. These are the mothers Chimalaya visited, not every birth in the area.",
     "home_birth": {
       "overall": {
-        "pct": 4.6,
+        "pct": 4.5,
         "n": 77,
-        "of": 1690
+        "of": 1695
       },
       "by_year": [
         {
@@ -2090,9 +2090,9 @@
         },
         {
           "year": "2026",
-          "n": 156,
+          "n": 161,
           "count": 5,
-          "pct": 3.2,
+          "pct": 3.1,
           "partial": true
         }
       ]
@@ -2101,7 +2101,7 @@
       "overall": {
         "pct": 4.4,
         "n": 72,
-        "of": 1624
+        "of": 1629
       },
       "by_year": [
         {
@@ -2162,9 +2162,9 @@
         },
         {
           "year": "2026",
-          "n": 156,
+          "n": 161,
           "count": 6,
-          "pct": 3.8,
+          "pct": 3.7,
           "partial": true
         }
       ],
@@ -2182,7 +2182,7 @@
         {
           "illness": "Diabetes",
           "n": 15,
-          "pct": 1.4
+          "pct": 1.3
         },
         {
           "illness": "Others (fewer than 5 each)",
@@ -2257,15 +2257,15 @@
           },
           {
             "year": "2026",
-            "n": 156,
-            "count": 91,
-            "pct": 58.3,
+            "n": 161,
+            "count": 93,
+            "pct": 57.8,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1689,
-          "count": 833,
+          "n": 1694,
+          "count": 835,
           "pct": 49.3
         }
       },
@@ -2330,15 +2330,15 @@
           },
           {
             "year": "2026",
-            "n": 156,
-            "count": 15,
-            "pct": 9.6,
+            "n": 161,
+            "count": 16,
+            "pct": 9.9,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1627,
-          "count": 146,
+          "n": 1632,
+          "count": 147,
           "pct": 9.0
         }
       },
@@ -2403,14 +2403,14 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 4,
-            "pct": 2.6,
+            "pct": 2.5,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1689,
+          "n": 1694,
           "count": 83,
           "pct": 4.9
         }
@@ -2476,14 +2476,14 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 5,
-            "pct": 3.2,
+            "pct": 3.1,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1690,
+          "n": 1695,
           "count": 83,
           "pct": 4.9
         }
@@ -2549,16 +2549,16 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 0,
             "pct": 0.0,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1675,
+          "n": 1680,
           "count": 83,
-          "pct": 5.0
+          "pct": 4.9
         }
       },
       "jaundice": {
@@ -2622,15 +2622,15 @@
           },
           {
             "year": "2026",
-            "n": 156,
-            "count": 47,
-            "pct": 30.1,
+            "n": 161,
+            "count": 50,
+            "pct": 31.1,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1688,
-          "count": 850,
+          "n": 1693,
+          "count": 853,
           "pct": 50.4
         }
       },
@@ -2695,14 +2695,14 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 1,
             "pct": 0.6,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1689,
+          "n": 1694,
           "count": 110,
           "pct": 6.5
         }
@@ -2768,16 +2768,16 @@
           },
           {
             "year": "2026",
-            "n": 156,
-            "count": 54,
-            "pct": 34.6,
+            "n": 161,
+            "count": 56,
+            "pct": 34.8,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1691,
-          "count": 596,
-          "pct": 35.2
+          "n": 1696,
+          "count": 598,
+          "pct": 35.3
         }
       },
       "mother_pale": {
@@ -2841,14 +2841,14 @@
           },
           {
             "year": "2026",
-            "n": 155,
+            "n": 160,
             "count": 0,
             "pct": 0.0,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1687,
+          "n": 1692,
           "count": 71,
           "pct": 4.2
         }
@@ -2914,14 +2914,14 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 9,
-            "pct": 5.8,
+            "pct": 5.6,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1686,
+          "n": 1691,
           "count": 252,
           "pct": 14.9
         }
@@ -2987,14 +2987,14 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 1,
             "pct": 0.6,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1688,
+          "n": 1693,
           "count": 79,
           "pct": 4.7
         }
@@ -3060,14 +3060,14 @@
           },
           {
             "year": "2026",
-            "n": 155,
+            "n": 160,
             "count": 6,
-            "pct": 3.9,
+            "pct": 3.8,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1681,
+          "n": 1686,
           "count": 109,
           "pct": 6.5
         }
@@ -3133,14 +3133,14 @@
           },
           {
             "year": "2026",
-            "n": 156,
+            "n": 161,
             "count": 5,
-            "pct": 3.2,
+            "pct": 3.1,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1685,
+          "n": 1690,
           "count": 108,
           "pct": 6.4
         }
@@ -3206,15 +3206,15 @@
           },
           {
             "year": "2026",
-            "n": 156,
-            "count": 140,
-            "pct": 89.7,
+            "n": 161,
+            "count": 144,
+            "pct": 89.4,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1679,
-          "count": 1422,
+          "n": 1684,
+          "count": 1426,
           "pct": 84.7
         }
       },
@@ -3279,15 +3279,15 @@
           },
           {
             "year": "2026",
-            "n": 154,
-            "count": 64,
-            "pct": 41.6,
+            "n": 159,
+            "count": 66,
+            "pct": 41.5,
             "partial": true
           }
         ],
         "overall": {
-          "n": 1592,
-          "count": 780,
+          "n": 1597,
+          "count": 782,
           "pct": 49.0
         }
       }
@@ -3394,14 +3394,14 @@
           },
           {
             "year": "2026",
-            "caesarean": 58.3,
-            "low_birth_weight": 9.6,
-            "birth_complication": 2.6,
-            "baby_did_not_cry": 3.2,
+            "caesarean": 57.8,
+            "low_birth_weight": 9.9,
+            "birth_complication": 2.5,
+            "baby_did_not_cry": 3.1,
             "problem_after_birth": 0.0,
-            "jaundice": 30.1,
+            "jaundice": 31.1,
             "umbilicus_not_normal": 0.6,
-            "skin_rash": 34.6,
+            "skin_rash": 34.8,
             "mother_pale": 0.0
           }
         ]
@@ -3475,11 +3475,11 @@
           },
           {
             "year": "2026",
-            "other_food_or_drink": 5.8,
+            "other_food_or_drink": 5.6,
             "water_given": 0.6,
-            "few_feeds": 3.9,
-            "few_urines": 3.2,
-            "latch_needs_help": 89.7
+            "few_feeds": 3.8,
+            "few_urines": 3.1,
+            "latch_needs_help": 89.4
           }
         ]
       },
@@ -3520,7 +3520,7 @@
           },
           {
             "year": "2026",
-            "first_child": 41.6
+            "first_child": 41.5
           }
         ]
       }
@@ -3529,23 +3529,23 @@
       "mother": [
         {
           "occupation": "Housewife",
-          "n": 760,
-          "pct": 68.7
+          "n": 761,
+          "pct": 68.4
         },
         {
           "occupation": "Service",
-          "n": 144,
+          "n": 145,
           "pct": 13.0
         },
         {
           "occupation": "Daily wage",
-          "n": 89,
-          "pct": 8.0
+          "n": 91,
+          "pct": 8.2
         },
         {
           "occupation": "Business",
-          "n": 58,
-          "pct": 5.2
+          "n": 59,
+          "pct": 5.3
         },
         {
           "occupation": "Other",
@@ -3561,23 +3561,23 @@
       "father": [
         {
           "occupation": "Business",
-          "n": 289,
-          "pct": 26.1
+          "n": 291,
+          "pct": 26.2
         },
         {
           "occupation": "Daily wage",
-          "n": 288,
-          "pct": 26.0
+          "n": 290,
+          "pct": 26.1
         },
         {
           "occupation": "Service",
-          "n": 256,
+          "n": 257,
           "pct": 23.1
         },
         {
           "occupation": "Other",
           "n": 217,
-          "pct": 19.6
+          "pct": 19.5
         },
         {
           "occupation": "No work",
@@ -3613,8 +3613,8 @@
       "group": "mothers' group"
     },
     "children_weighed": {
-      "boys": 2371,
-      "girls": 2012
+      "boys": 2375,
+      "girls": 2017
     },
     "boys": [
       {
@@ -3640,8 +3640,8 @@
         "n_2024": 105,
         "y2025": 3.16,
         "n_2025": 91,
-        "y2026": 3.11,
-        "n_2026": 84,
+        "y2026": 3.09,
+        "n_2026": 87,
         "group_all": null,
         "n_group": null
       },
@@ -3769,8 +3769,8 @@
         "n_2024": 44,
         "y2025": 5.45,
         "n_2025": 35,
-        "y2026": 5.47,
-        "n_2026": 41,
+        "y2026": 5.46,
+        "n_2026": 42,
         "who_minus3sd": null,
         "who_minus2sd": null,
         "who_median": null,
@@ -5071,7 +5071,7 @@
         "y2025": 2.99,
         "n_2025": 77,
         "y2026": 3.03,
-        "n_2026": 72,
+        "n_2026": 74,
         "group_all": null,
         "n_group": null
       },
@@ -5199,8 +5199,8 @@
         "n_2024": 26,
         "y2025": 5.01,
         "n_2025": 43,
-        "y2026": 5.01,
-        "n_2026": 36,
+        "y2026": 5.02,
+        "n_2026": 37,
         "who_minus3sd": null,
         "who_minus2sd": null,
         "who_median": null,
@@ -6498,8 +6498,8 @@
       "group": "mothers' group"
     },
     "children_measured": {
-      "boys": 1480,
-      "girls": 1257
+      "boys": 1481,
+      "girls": 1260
     },
     "boys": [
       {
@@ -6654,8 +6654,8 @@
         "n_2024": 44,
         "y2025": 59.49,
         "n_2025": 35,
-        "y2026": 58.6,
-        "n_2026": 42,
+        "y2026": 58.56,
+        "n_2026": 43,
         "who_minus3sd": null,
         "who_minus2sd": null,
         "who_median": null,
@@ -8084,8 +8084,8 @@
         "n_2024": 26,
         "y2025": 57.62,
         "n_2025": 43,
-        "y2026": 57.46,
-        "n_2026": 35,
+        "y2026": 57.39,
+        "n_2026": 36,
         "who_minus3sd": null,
         "who_minus2sd": null,
         "who_median": null,
@@ -9364,11 +9364,11 @@
   },
   "origin": {
     "note": "Renting is a stand-in for coming from outside Bode: the form asks whether the mother lives in rent and, if so, which district she is from. Kobo form only, since 2021.",
-    "answers": 1107,
+    "answers": 1112,
     "renting": {
-      "pct": 50.3,
-      "n": 557,
-      "of": 1107
+      "pct": 50.4,
+      "n": 560,
+      "of": 1112
     },
     "from": "2021",
     "by_year": [
@@ -9409,23 +9409,23 @@
       },
       {
         "year": "2026",
-        "n": 156,
-        "renting": 95,
+        "n": 161,
+        "renting": 98,
         "pct": 60.9,
         "partial": true
       }
     ],
-    "districts_known": 512,
+    "districts_known": 515,
     "top_districts": [
       {
         "district": "Sindhupalchok",
-        "n": 118,
-        "pct": 23.0
+        "n": 119,
+        "pct": 23.1
       },
       {
         "district": "Ramechhap",
-        "n": 65,
-        "pct": 12.7
+        "n": 66,
+        "pct": 12.8
       },
       {
         "district": "Kavrepalanchok",
@@ -9458,12 +9458,12 @@
         "pct": 2.7
       },
       {
-        "district": "Khotang",
-        "n": 12,
-        "pct": 2.3
+        "district": "Bhaktapur",
+        "n": 13,
+        "pct": 2.5
       },
       {
-        "district": "Bhaktapur",
+        "district": "Khotang",
         "n": 12,
         "pct": 2.3
       }
@@ -9473,35 +9473,35 @@
     "followup": [
       {
         "visit": "Second visit",
-        "renting": 98.7,
+        "renting": 98.5,
         "not_renting": 98.0,
-        "renting_n": 530,
-        "renting_of": 537,
-        "not_renting_n": 530,
-        "not_renting_of": 541
+        "renting_n": 536,
+        "renting_of": 544,
+        "not_renting_n": 531,
+        "not_renting_of": 542
       },
       {
         "visit": "Third visit",
         "renting": 98.4,
         "not_renting": 95.2,
-        "renting_n": 501,
-        "renting_of": 509,
-        "not_renting_n": 500,
-        "not_renting_of": 525
+        "renting_n": 503,
+        "renting_of": 511,
+        "not_renting_n": 501,
+        "not_renting_of": 526
       },
       {
         "visit": "Six-month visit",
         "renting": 98.1,
-        "not_renting": 96.0,
-        "renting_n": 461,
-        "renting_of": 470,
-        "not_renting_n": 405,
-        "not_renting_of": 422
+        "not_renting": 95.5,
+        "renting_n": 463,
+        "renting_of": 472,
+        "not_renting_n": 406,
+        "not_renting_of": 425
       }
     ]
   },
   "watch": {
-    "as_of": "2026-11-16",
+    "as_of": "2026-11-23",
     "rows": [
       {
         "area": "Home visits",
@@ -9528,11 +9528,11 @@
       {
         "area": "Follow-up",
         "indicator": "Babies who had the second visit",
-        "now": "96% (119 of 124)",
+        "now": "96% (126 of 132)",
         "now_period": "2026 so far",
         "before": "100% (160 of 160)",
         "before_period": "2025",
-        "change": "-4.0 points",
+        "change": "-4.5 points",
         "status": "▼ Worse",
         "note": "Only babies old enough for the visit are counted."
       },
@@ -9572,7 +9572,7 @@
       {
         "area": "Records",
         "indicator": "Missed visits with no reason written down",
-        "now": "90% (299 of 334)",
+        "now": "90% (302 of 337)",
         "now_period": "all years",
         "before": "",
         "before_period": "",
@@ -9594,7 +9594,7 @@
       {
         "area": "Follow-up",
         "indicator": "Babies who had the third visit",
-        "now": "99% (79 of 80)",
+        "now": "99% (82 of 83)",
         "now_period": "2026 so far",
         "before": "100% (160 of 160)",
         "before_period": "2025",
@@ -9605,11 +9605,11 @@
       {
         "area": "Follow-up",
         "indicator": "Babies who had the six-month visit",
-        "now": "97% (36 of 37)",
+        "now": "93% (39 of 42)",
         "now_period": "2026 so far",
         "before": "99% (158 of 160)",
         "before_period": "2025",
-        "change": "-1.5 points",
+        "change": "-5.9 points",
         "status": "● Similar",
         "note": "Only babies old enough for the visit are counted."
       },
@@ -9810,7 +9810,7 @@
         },
         {
           "date": "2026-01-01",
-          "value": 96.0,
+          "value": 95.5,
           "reference": 100.0
         }
       ],
@@ -9905,7 +9905,7 @@
         },
         {
           "label": "Now",
-          "value": 96.0
+          "value": 95.5
         }
       ],
       "third_followup": [
@@ -9925,7 +9925,7 @@
         },
         {
           "label": "Now",
-          "value": 97.3
+          "value": 92.9
         }
       ],
       "ebf_six_months": [
@@ -9997,7 +9997,7 @@
       "reasons_unrecorded": [
         {
           "label": "Missed visits with no reason written down",
-          "value": 89.5
+          "value": 89.6
         }
       ]
     }
@@ -13539,8 +13539,8 @@
         "v3_n": 19,
         "v3_of": 19,
         "v3_pct12": 100.0,
-        "v6m_n": 18,
-        "v6m_of": 18,
+        "v6m_n": 19,
+        "v6m_of": 19,
         "v6m_pct12": 98.8,
         "ebf6_n": 8,
         "ebf6_of": 13,
@@ -13576,9 +13576,9 @@
         "v3_n": 17,
         "v3_of": 18,
         "v3_pct12": 99.4,
-        "v6m_n": 4,
-        "v6m_of": 5,
-        "v6m_pct12": 98.2,
+        "v6m_n": 6,
+        "v6m_of": 9,
+        "v6m_pct12": 97.0,
         "ebf6_n": 9,
         "ebf6_of": 25,
         "ebf6_pct12": 62.6,
@@ -13613,7 +13613,7 @@
         "v3_n": 14,
         "v3_of": 14,
         "v3_pct12": 99.4,
-        "v6m_pct12": 98.0,
+        "v6m_pct12": 96.8,
         "ebf6_n": 8,
         "ebf6_of": 18,
         "ebf6_pct12": 60.9,
@@ -13648,7 +13648,7 @@
         "v3_n": 12,
         "v3_of": 12,
         "v3_pct12": 99.4,
-        "v6m_pct12": 97.8,
+        "v6m_pct12": 96.5,
         "ebf6_n": 11,
         "ebf6_of": 13,
         "ebf6_pct12": 63.1,
@@ -13680,8 +13680,10 @@
         "v2_n": 9,
         "v2_of": 9,
         "v2_pct12": 100.0,
+        "v3_n": 6,
+        "v3_of": 6,
         "v3_pct12": 99.4,
-        "v6m_pct12": 97.7,
+        "v6m_pct12": 96.3,
         "ebf6_n": 5,
         "ebf6_of": 7,
         "ebf6_pct12": 62.3,
@@ -13714,7 +13716,7 @@
         "v2_of": 12,
         "v2_pct12": 100.0,
         "v3_pct12": 99.4,
-        "v6m_pct12": 97.3,
+        "v6m_pct12": 95.8,
         "ebf6_n": 6,
         "ebf6_of": 14,
         "ebf6_pct12": 60.0,
@@ -13746,8 +13748,8 @@
         "v2_n": 15,
         "v2_of": 18,
         "v2_pct12": 98.2,
-        "v3_pct12": 99.2,
-        "v6m_pct12": 97.8,
+        "v3_pct12": 99.3,
+        "v6m_pct12": 95.7,
         "ebf6_n": 7,
         "ebf6_of": 14,
         "ebf6_pct12": 59.7,
@@ -13776,11 +13778,11 @@
         "group_sessions": 8,
         "group_attendances": 69,
         "visits_total": 51,
-        "v2_n": 6,
-        "v2_of": 8,
-        "v2_pct12": 97.0,
+        "v2_n": 13,
+        "v2_of": 16,
+        "v2_pct12": 96.6,
         "v3_pct12": 99.2,
-        "v6m_pct12": 97.5,
+        "v6m_pct12": 95.2,
         "ebf6_n": 7,
         "ebf6_of": 13,
         "ebf6_pct12": 57.9,
@@ -13809,9 +13811,9 @@
         "group_sessions": 0,
         "group_attendances": 0,
         "visits_total": 32,
-        "v2_pct12": 96.8,
+        "v2_pct12": 96.3,
         "v3_pct12": 99.1,
-        "v6m_pct12": 97.1,
+        "v6m_pct12": 94.5,
         "ebf6_pct12": 57.9,
         "ebf3_pct12": 98.0,
         "early_n": 7,
@@ -13829,32 +13831,32 @@
       },
       {
         "month": "2026-11-01",
-        "visits_first": 6,
-        "visits_second": 3,
-        "visits_third": 5,
+        "visits_first": 11,
+        "visits_second": 6,
+        "visits_third": 9,
         "visits_six_month": 2,
         "group_sessions": 0,
         "group_attendances": 0,
-        "visits_total": 16,
-        "v2_pct12": 96.3,
+        "visits_total": 28,
+        "v2_pct12": 95.8,
         "v3_pct12": 98.9,
-        "v6m_pct12": 95.8,
+        "v6m_pct12": 92.5,
         "ebf6_pct12": 56.0,
-        "ebf3_n": 5,
-        "ebf3_of": 5,
-        "ebf3_pct12": 97.9,
-        "early_n": 4,
-        "early_of": 6,
-        "early_pct12": 55.4,
-        "formula_n": 0,
-        "formula_of": 6,
-        "formula_pct12": 12.0,
-        "within7_n": 1,
-        "within7_of": 6,
-        "within7_pct12": 22.6,
-        "within14_n": 2,
-        "within14_of": 6,
-        "within14_pct12": 59.1
+        "ebf3_n": 9,
+        "ebf3_of": 9,
+        "ebf3_pct12": 98.0,
+        "early_n": 9,
+        "early_of": 11,
+        "early_pct12": 56.7,
+        "formula_n": 2,
+        "formula_of": 11,
+        "formula_pct12": 12.9,
+        "within7_n": 2,
+        "within7_of": 11,
+        "within7_pct12": 22.5,
+        "within14_n": 5,
+        "within14_of": 11,
+        "within14_pct12": 59.2
       }
     ],
     "yearly": [
@@ -14194,39 +14196,39 @@
       {
         "year": 2026,
         "partial": true,
-        "visits_first": 153,
-        "visits_second": 136,
-        "visits_third": 122,
+        "visits_first": 158,
+        "visits_second": 139,
+        "visits_third": 126,
         "visits_six_month": 139,
         "group_sessions": 74,
         "group_attendances": 605,
-        "visits_total": 550,
-        "v2_n": 119,
-        "v2_of": 124,
-        "v2_pct": 96.0,
-        "v3_n": 79,
-        "v3_of": 80,
+        "visits_total": 562,
+        "v2_n": 126,
+        "v2_of": 132,
+        "v2_pct": 95.5,
+        "v3_n": 82,
+        "v3_of": 83,
         "v3_pct": 98.8,
-        "v6m_n": 36,
-        "v6m_of": 37,
-        "v6m_pct": 97.3,
+        "v6m_n": 39,
+        "v6m_of": 42,
+        "v6m_pct": 92.9,
         "ebf6_n": 70,
         "ebf6_of": 131,
         "ebf6_pct": 53.4,
-        "ebf3_n": 114,
-        "ebf3_of": 117,
-        "ebf3_pct": 97.4,
-        "early_n": 88,
-        "early_of": 156,
-        "early_pct": 56.4,
-        "formula_n": 19,
-        "formula_of": 156,
-        "formula_pct": 12.2,
-        "within7_n": 35,
-        "within7_of": 153,
-        "within7_pct": 22.9,
-        "within14_n": 89,
-        "within14_of": 153,
+        "ebf3_n": 118,
+        "ebf3_of": 121,
+        "ebf3_pct": 97.5,
+        "early_n": 93,
+        "early_of": 161,
+        "early_pct": 57.8,
+        "formula_n": 21,
+        "formula_of": 161,
+        "formula_pct": 13.0,
+        "within7_n": 36,
+        "within7_of": 158,
+        "within7_pct": 22.8,
+        "within14_n": 92,
+        "within14_of": 158,
         "within14_pct": 58.2,
         "group_sessions_month": 8.2,
         "group_per_session": 8.2,
@@ -15164,7 +15166,7 @@
           },
           {
             "label": "Now",
-            "value": 96.0
+            "value": 95.5
           }
         ],
         "v3_pct": [
@@ -15184,7 +15186,7 @@
           },
           {
             "label": "Now",
-            "value": 97.3
+            "value": 92.9
           }
         ],
         "ebf6_pct": [
@@ -15204,7 +15206,7 @@
           },
           {
             "label": "Now",
-            "value": 97.4
+            "value": 97.5
           }
         ],
         "early_pct": [
@@ -15214,7 +15216,7 @@
           },
           {
             "label": "Now",
-            "value": 56.4
+            "value": 57.8
           }
         ],
         "formula_pct": [
@@ -15224,7 +15226,7 @@
           },
           {
             "label": "Now",
-            "value": 12.2
+            "value": 13.0
           }
         ],
         "within7_pct": [
@@ -15234,7 +15236,7 @@
           },
           {
             "label": "Now",
-            "value": 22.9
+            "value": 22.8
           }
         ],
         "within14_pct": [
@@ -15286,7 +15288,7 @@
           },
           {
             "label": "Now",
-            "value": 96.0
+            "value": 95.5
           }
         ],
         "v3_pct": [
@@ -15306,7 +15308,7 @@
           },
           {
             "label": "Now",
-            "value": 97.3
+            "value": 92.9
           }
         ],
         "ebf6_pct": [
@@ -15326,7 +15328,7 @@
           },
           {
             "label": "Now",
-            "value": 97.4
+            "value": 97.5
           }
         ],
         "early_pct": [
@@ -15336,7 +15338,7 @@
           },
           {
             "label": "Now",
-            "value": 56.4
+            "value": 57.8
           }
         ],
         "formula_pct": [
@@ -15346,7 +15348,7 @@
           },
           {
             "label": "Now",
-            "value": 12.2
+            "value": 13.0
           }
         ],
         "within7_pct": [
@@ -15356,7 +15358,7 @@
           },
           {
             "label": "Now",
-            "value": 22.9
+            "value": 22.8
           }
         ],
         "within14_pct": [
@@ -16340,7 +16342,7 @@
           },
           {
             "label": "Now",
-            "value": 96.0
+            "value": 95.5
           }
         ],
         "v3_pct": [
@@ -16360,7 +16362,7 @@
           },
           {
             "label": "Now",
-            "value": 97.3
+            "value": 92.9
           }
         ],
         "ebf6_pct": [
@@ -16380,7 +16382,7 @@
           },
           {
             "label": "Now",
-            "value": 97.4
+            "value": 97.5
           }
         ],
         "early_pct": [
@@ -16390,7 +16392,7 @@
           },
           {
             "label": "Now",
-            "value": 56.4
+            "value": 57.8
           }
         ],
         "formula_pct": [
@@ -16400,7 +16402,7 @@
           },
           {
             "label": "Now",
-            "value": 12.2
+            "value": 13.0
           }
         ],
         "within7_pct": [
@@ -16410,7 +16412,7 @@
           },
           {
             "label": "Now",
-            "value": 22.9
+            "value": 22.8
           }
         ],
         "within14_pct": [
@@ -16462,7 +16464,7 @@
           },
           {
             "label": "Now",
-            "value": 96.0
+            "value": 95.5
           }
         ],
         "v3_pct": [
@@ -16482,7 +16484,7 @@
           },
           {
             "label": "Now",
-            "value": 97.3
+            "value": 92.9
           }
         ],
         "ebf6_pct": [
@@ -16502,7 +16504,7 @@
           },
           {
             "label": "Now",
-            "value": 97.4
+            "value": 97.5
           }
         ],
         "early_pct": [
@@ -16512,7 +16514,7 @@
           },
           {
             "label": "Now",
-            "value": 56.4
+            "value": 57.8
           }
         ],
         "formula_pct": [
@@ -16522,7 +16524,7 @@
           },
           {
             "label": "Now",
-            "value": 12.2
+            "value": 13.0
           }
         ],
         "within7_pct": [
@@ -16532,7 +16534,7 @@
           },
           {
             "label": "Now",
-            "value": 22.9
+            "value": 22.8
           }
         ],
         "within14_pct": [
